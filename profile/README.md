@@ -7,7 +7,7 @@ Open tools for Sony cameras that run PlayMemories Camera Apps (PMCA).
 - [Sony Open PMCA](https://github.com/OpenPMCA/Sony-Open-PMCA): desktop app for macOS, Windows and Linux. Reads camera details, installs apps from a catalog or an APK file, and runs tweak tools for older bodies.
 - [Open-PMCA-Tweak-Framework](https://github.com/OpenPMCA/Open-PMCA-Tweak-Framework): Java library and build tooling for apps that run on the camera (Android API 10).
 - [Hello Camera](https://github.com/OpenPMCA/Hello-Camera): read-only diagnostic app built on the framework.
-- [FilmLab](https://github.com/OpenPMCA/FilmLab): camera app that shoots with film stock looks. Choose a roll, load it, shoot. Not yet run on a camera.
+- [FilmLab](https://github.com/OpenPMCA/FilmLab): camera app that shoots with film stock looks. Choose a roll, load it, shoot.
 
 ## Camera support
 
