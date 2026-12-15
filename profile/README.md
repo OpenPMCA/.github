@@ -21,10 +21,6 @@ All install from the OpenPMCA section of Sony Open PMCA's app list.
 
 - [Open-PMCA-Tweak-Framework](https://github.com/OpenPMCA/Open-PMCA-Tweak-Framework): Java library and build tooling for apps that run on the camera (Android API 10).
 
-## Camera support
-
-Only the Sony ILCE-7 with RecipeLab and Hello Camera has been verified on hardware. AutoLab, BoothLab, BracketLab and FrameLab have not yet run on a camera. Other models follow the upstream device list and are unverified. A report with the model, firmware and what happened is the most useful contribution.
-
 ## Contributing
 
 Open an issue or a pull request in the repository concerned. All projects are MIT licensed.
